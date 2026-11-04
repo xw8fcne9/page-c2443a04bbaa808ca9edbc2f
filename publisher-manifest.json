@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "1166ea053d5d1d8c63309621",
+  "owner": "xw8fcne9",
+  "repo": "page-c2443a04bbaa808ca9edbc2f",
+  "title": "贰叁叁雲",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c2443a04bbaa808ca9edbc2f",
+      "a": "贰叁叁雲",
+      "b": "",
+      "entity": "贰叁叁雲",
+      "brand": "贰叁叁雲",
+      "separator": "",
+      "path": "index.html",
+      "hash": "c4ff41c563e483ba174c345382cc037f67b9619cc00eef2ba8f5db99da04da4a",
+      "content": {
+        "keyword1": "贰叁叁雲",
+        "keyword2": "",
+        "primary_entity": "贰叁叁雲",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "贰叁叁雲官网页面，整理贰叁叁雲机场套餐价格、客户端使用说明与常见问题，帮助用户快速了解基础版、旗舰版与团队版差异。",
+          "AI_DESCRIPTION": "贰叁叁雲官网页面，整理贰叁叁雲机场套餐价格、客户端使用说明与常见问题，帮助用户快速了解基础版、旗舰版与团队版差异。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root{--deep:#0b1f3a;--deep2:#123058;--ink:#eaf1fb;--muted:#9db2d0;--amber:#f2a33c;--amber2:#ffc46b;--card:#12294c;--line:rgba(242,163,60,.25);--radius:26px}\n*{margin:0;padding:0;box-sizing:border-box}\nhtml{}\nbody{background:linear-gradient(180deg,#081a33 0%,#0b1f3a 40%,#0d2547 100%);color:var(--ink);font-family:\"PingFang SC\",\"Microsoft YaHei\",\"Noto Sans SC\",sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}\na{color:var(--amber);text-decoration:none}\na:hover{color:var(--amber2)}\nmain{display:block}\n.wrap{max-width:1080px;margin:0 auto;padding:0 22px}\n\n/* 首屏 */\n.hero{padding:72px 0 40px;border-bottom:1px solid rgba(255,255,255,.08)}\n.kicker{color:var(--amber);letter-spacing:.35em;font-size:13px;text-transform:uppercase}\n.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.2;margin:18px 0 24px;font-weight:800}\n.hero h1 em{font-style:normal;color:var(--amber)}\n.lede{max-width:760px;color:var(--muted);font-size:17px}\n.lede p{margin-bottom:14px}\n.lede strong{color:var(--ink);font-weight:600}\n.anchor-tags{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}\n.anchor-tags a{border:1px solid var(--line);border-radius:999px;padding:9px 20px;font-size:14px;color:var(--ink);background:rgba(242,163,60,.06);transition:background .2s}\n.anchor-tags a:hover{background:rgba(242,163,60,.16);color:var(--amber2)}\n\n/* 区块 */\nsection{padding:64px 0}\nh2{font-size:clamp(24px,4vw,34px);margin-bottom:10px;font-weight:700}\nh2 span{color:var(--amber)}\n.sub{color:var(--muted);max-width:640px;margin-bottom:36px;font-size:15px}\nh3{font-size:19px;margin-bottom:10px}\n\n/* 套餐阶梯 */\n.plans{display:flex;flex-direction:column;gap:26px}\n.plan{background:var(--card);border-radius:var(--radius);box-shadow:0 18px 40px rgba(3,10,25,.45);padding:30px 32px;border:1px solid rgba(255,255,255,.06)}\n.plan.step1{width:100%}\n.plan.step2{width:88%;margin-left:6%;border-color:var(--line);position:relative}\n.plan.step3{width:76%;margin-left:12%}\n.plan .badge{display:inline-block;background:var(--amber);color:#0b1f3a;font-size:12px;font-weight:700;border-radius:999px;padding:3px 12px;margin-bottom:10px;letter-spacing:.1em}\n.plan .price{font-size:30px;font-weight:800;color:var(--amber2);margin:6px 0 2px}\n.plan .annual{color:var(--muted);font-size:14px;margin-bottom:16px}\n.plan ul{list-style:none;display:grid;gap:8px}\n.plan li{padding-left:22px;position:relative;font-size:15px;color:#d5e2f5}\n.plan li::before{content:\"—\";position:absolute;left:0;color:var(--amber)}\n.plan-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}\n\n/* 客户端 */\n.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}\n.client{background:var(--card);border-radius:var(--radius);box-shadow:0 14px 32px rgba(3,10,25,.4);padding:26px;border:1px solid rgba(255,255,255,.06)}\n.client .tag{color:var(--amber);font-size:13px;letter-spacing:.15em;margin-bottom:6px;display:block}\n.client p{color:var(--muted);font-size:14.5px}\n\n/* 使用说明 */\n.steps{counter-reset:s;display:grid;gap:18px}\n.step{counter-increment:s;background:var(--card);border-radius:var(--radius);box-shadow:0 12px 28px rgba(3,10,25,.35);padding:22px 26px 22px 76px;position:relative;border:1px solid rgba(255,255,255,.06)}\n.step::before{content:counter(s,decimal-leading-zero);position:absolute;left:24px;top:22px;font-size:22px;font-weight:800;color:var(--amber)}\n.step p{color:var(--muted);font-size:15px}\n.step strong{color:var(--ink)}\n\n/* FAQ 分组 */\n.faq-group{margin-bottom:34px}\n.faq-group>h3{color:var(--amber);font-size:15px;letter-spacing:.2em;margin-bottom:16px;text-transform:uppercase}\n.faq-item{background:var(--card);border-radius:var(--radius);box-shadow:0 10px 24px rgba(3,10,25,.35);padding:20px 26px;margin-bottom:14px;border:1px solid rgba(255,255,255,.06)}\n.faq-item .q{font-weight:700;margin-bottom:8px}\n.faq-item .q::before{content:\"Q · \";color:var(--amber)}\n.faq-item .a{color:var(--muted);font-size:15px}\n.faq-item .a::before{content:\"A · \";color:var(--amber);font-weight:700}\n\nfooter{border-top:1px solid rgba(255,255,255,.08);padding:34px 0 48px;color:var(--muted);font-size:13px}\nfooter .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}\n\n@media(max-width:720px){\n.plan.step2,.plan.step3{width:100%;margin-left:0}\n.hero{padding-top:52px}\nsection{padding:48px 0}\n}\n</style><main>\n\n<header class=\"hero\">\n<div class=\"wrap\">\n<p class=\"kicker\">贰叁叁雲 · 机场服务导览</p>\n<h1>贰叁叁雲：<br>把复杂的网络，<br>折叠成<em>一次点击</em>。</h1>\n<div class=\"lede\">\n<p>好的网络服务不该让人费心。打开客户端，连上节点，剩下的交给线路。这是贰叁叁雲机场一直以来的做事方式。</p>\n<p>本页为你整理<strong>套餐价格、客户端说明与常见问题</strong>。没有冗余术语，只有需要知道的信息。三分钟读完，直接上手。</p>\n</div>\n<nav class=\"anchor-tags\" aria-label=\"页面导航\">\n<a href=\"#plans\">套餐价格</a>\n<a href=\"#clients\">客户端</a>\n<a href=\"#guide\">使用说明</a>\n<a href=\"#faq\">常见问题</a>\n</nav>\n</div>\n</header>\n\n<section id=\"plans\">\n<div class=\"wrap\">\n<h2>套餐 <span>价格</span></h2>\n<p class=\"sub\">三档套餐，阶梯递进。流量、设备数、线路等级逐级提升。按年付更划算。</p>\n\n<div class=\"plans\">\n<article class=\"plan step1\">\n<div class=\"plan-head\">\n<h3>基础版</h3>\n<div class=\"price\">¥15<small>/月</small></div>\n</div>\n<p class=\"annual\">按年付仅需 ¥150/年</p>\n<ul>\n<li>每月 100GB 极速流量</li>\n<li>支持 3 台设备同时在线</li>\n<li>解锁基础流媒体</li>\n<li>普通线路节点池</li>\n</ul>\n</article>\n\n<article class=\"plan step2\">\n<span class=\"badge\">热门推荐</span>\n<div class=\"plan-head\">\n<h3>旗舰版</h3>\n<div class=\"price\">¥35<small>/月</small></div>\n</div>\n<p class=\"annual\">按年付仅需 ¥350/年</p>\n<ul>\n<li>每月 300GB 极速流量</li>\n<li>支持 5 台设备同时在线</li>\n<li>全节点原生流媒体解锁</li>\n<li>IPLC 专线游戏加速优化</li>\n<li>7x24 优先工单支持</li>\n</ul>\n</article>\n\n<article class=\"plan step3\">\n<div class=\"plan-head\">\n<h3>团队版</h3>\n<div class=\"price\">¥85<small>/月</small></div>\n</div>\n<p class=\"annual\">按年付仅需 ¥850/年</p>\n<ul>\n<li>每月 1000GB 极速流量</li>\n<li>支持 20 台设备同时在线</li>\n<li>VIP 专属高带宽节点</li>\n<li>支持企业定制路由</li>\n<li>专属客户经理服务</li>\n</ul>\n</article>\n</div>\n</div>\n</section>\n\n<section id=\"clients\">\n<div class=\"wrap\">\n<h2>客户端 <span>接入</span></h2>\n<p class=\"sub\">贰叁叁雲通过订阅链接接入主流客户端。下载地址以官网用户中心内提供的为准。</p>\n\n<div class=\"clients\">\n<article class=\"client\">\n<span class=\"tag\">WINDOWS / MAC</span>\n<h3>桌面端</h3>\n<p>在用户中心复制订阅链接，粘贴至兼容客户端的订阅栏，更新后即可看到节点列表。选择节点，开启连接。</p>\n</article>\n<article class=\"client\">\n<span class=\"tag\">IOS / ANDROID</span>\n<h3>移动端</h3>\n<p>手机端同样使用订阅链接导入。添加订阅后建议开启自动更新，节点信息会保持最新状态。</p>\n</article>\n<article class=\"client\">\n<span class=\"tag\">订阅管理</span>\n<h3>用户中心</h3>\n<p>登录用户中心可查看剩余流量、重置订阅链接、管理在线设备。套餐续费与升级也在此处完成。</p>\n</article>\n</div>\n</div>\n</section>\n\n<section id=\"guide\">\n<div class=\"wrap\">\n<h2>使用 <span>说明</span></h2>\n<p class=\"sub\">从注册到连接，四步完成。</p>\n\n<div class=\"steps\">\n<div class=\"step\">\n<strong>注册并登录用户中心。</strong>\n<p>使用邮箱完成注册。登录后进入套餐页面，选择基础版、旗舰版或团队版。</p>\n</div>\n<div class=\"step\">\n<strong>复制专属订阅链接。</strong>\n<p>在用户中心首页找到订阅地址。该链接绑定你的账号，请勿分享给他人。</p>\n</div>\n<div class=\"step\">\n<strong>导入客户端。</strong>\n<p>打开你设备上的兼容客户端，添加订阅并更新。节点列表会自动同步。</p>\n</div>\n<div class=\"step\">\n<strong>选择节点并连接。</strong>\n<p>按延迟或用途挑选节点。流媒体选标注解锁的节点，游戏选专线优化节点。</p>\n</div>\n</div>\n</div>\n</section>\n\n<section id=\"faq\">\n<div class=\"wrap\">\n<h2>常见 <span>问题</span></h2>\n<p class=\"sub\">按主题分组。先找分类，再看答案。</p>\n\n<div class=\"faq-group\">\n<h3>套餐与计费</h3>\n<article class=\"faq-item\">\n<p class=\"q\">流量用完了怎么办？</p>\n<p class=\"a\">当月流量用尽后，可在用户中心续费或升级更高档位套餐。升级后立即获得新套餐的流量额度。</p>\n</article>\n<article class=\"faq-item\">\n<p class=\"q\">按年付和按月付有什么区别？</p>\n<p class=\"a\">权益完全相同。按年付价格更低，例如旗舰版月付 ¥35，年付合计 ¥350，相当于约两个月免费。</p>\n</article>\n<article class=\"faq-item\">\n<p class=\"q\">可以中途升级套餐吗？</p>\n<p class=\"a\">可以。在用户中心选择升级，差额按剩余时长折算，升级后设备数与流量额度即时生效。</p>\n</article>\n</div>\n\n<div class=\"faq-group\">\n<h3>设备与客户端</h3>\n<article class=\"faq-item\">\n<p class=\"q\">一个账号能在几台设备上用？</p>\n<p class=\"a\">基础版支持 3 台同时在线，旗舰版 5 台，团队版 20 台。超出数量的设备会被暂时挤下线。</p>\n</article>\n<article class=\"faq-item\">\n<p class=\"q\">客户端在哪里下载？</p>\n<p class=\"a\">请以用户中心内提供的客户端指引为准。不同系统对应不同客户端，导入订阅链接的方式一致。</p>\n</article>\n<article class=\"faq-item\">\n<p class=\"q\">订阅链接泄露了怎么办？</p>\n<p class=\"a\">立即在用户中心重置订阅链接。旧链接即刻失效，然后在各客户端更新为新链接即可。</p>\n</article>\n</div>\n\n<div class=\"faq-group\">\n<h3>连接与使用</h3>\n<article class=\"faq-item\">\n<p class=\"q\">节点连不上怎么排查？</p>\n<p class=\"a\">先在客户端更新订阅，再切换其他节点测试。若全部节点不可用，检查本地网络后提交工单。</p>\n</article>\n<article class=\"faq-item\">\n<p class=\"q\">看流媒体应该选哪个节点？</p>\n<p class=\"a\">选择节点列表中标注流媒体解锁的节点。旗舰版与团队版支持全节点原生解锁，体验更稳定。</p>\n</article>\n<article class=\"faq-item\">\n<p class=\"q\">游戏延迟高怎么办？</p>\n<p class=\"a\">旗舰版及以上套餐包含 IPLC 专线游戏加速优化节点，优先选择标注游戏加速的线路。</p>\n</article>\n</div>\n</div>\n</section>\n\n</main>\n\n<footer>\n<div class=\"wrap\">\n<span>贰叁叁雲 · 网络服务导览页</span>\n<span>套餐与价格以用户中心实时页面为准</span>\n</div>\n</footer>",
+          "hash": "eda173b4c2f9a4a87442986b480a4c444dc9371f49dc3055d941afb48bcc1082",
+          "seo": {
+            "title": "贰叁叁雲官网｜贰叁叁雲机场套餐、客户端与使用说明",
+            "keywords": "贰叁叁雲,贰叁叁雲官网,贰叁叁雲机场,贰叁叁雲机场官网,机场套餐,机场客户端,机场使用说明",
+            "description": "贰叁叁雲官网页面，整理贰叁叁雲机场套餐价格、客户端使用说明与常见问题，帮助用户快速了解基础版、旗舰版与团队版差异。"
+          },
+          "provider": "deepseek",
+          "model": "kimi-k3",
+          "design": {
+            "no": "7652",
+            "hero": "5 长文叙事开篇，像专栏文章",
+            "palette": "3 深海蓝配琥珀",
+            "nav": "3 首屏内嵌锚点标签",
+            "card": "3 大圆角软阴影",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "3 简洁利落的短句",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "testplat.cn",
+    "host": "p-76171f57fd.testplat.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "4f9c1392d0f60f69c44a32538239042262c3364795d5daad881b418c0af1f472",
+    "sitemap.xml": "ff80dce0f09f3c0ee6f6320bdf39ef06cc52076841a95eb708e9c5616f1ee9e0",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f370079cd673db4e9e8f8be7d6c07034540ffdb8e34e4d9d324fd94e8ec9f348",
+    "robots.txt": "689f32abee0de938ea6e15beb0981912d6ce88b9ec8cecce03d999be3b7766c3",
+    "6c4fb3e183361b2346a98add14a55364.txt": "4b5df62715aeea7db9f70b39e9fbe2a63f2829d2d0b361c40adf3187c4e09045"
+  },
+  "revision": "57b9b04e54bb24699f928b7ae4df4960fc3b23a13739fbb03d4cf1e47457e06a"
+}

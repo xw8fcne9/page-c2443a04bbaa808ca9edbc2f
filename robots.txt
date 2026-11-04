@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-76171f57fd.testplat.cn/sitemap.xml
